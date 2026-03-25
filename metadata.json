@@ -1,0 +1,5 @@
+{
+  "name": "E-Commerce Lab App",
+  "description": "A comprehensive e-commerce storefront demonstrating routing, state management (Redux, Zustand, Context), and form validation.",
+  "requestFramePermissions": []
+}
